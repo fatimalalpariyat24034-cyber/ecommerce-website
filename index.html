@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopVerse</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+  <div class="logo">
+    Shop<span>Verse</span>
+  </div>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Features</a>
+    <a href="#">Newsletter</a>
+  </nav>
+
+  <div class="nav-icons">
+    <i data-lucide="search"></i>
+
+    <div class="cart-icon" id="cartBtn">
+      <i data-lucide="shopping-cart"></i>
+      <span id="cartCount">0</span>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div class="hero-left">
+
+    <p class="mini-title">— NEW COLLECTION 2026</p>
+
+    <h1>
+      Discover Products <br>
+      <span>You’ll Love</span>
+    </h1>
+
+    <p class="hero-text">
+      Curated selection of premium electronics, fashion,
+      home goods and more — all in one place.
+    </p>
+
+    <div class="hero-buttons">
+      <button class="primary-btn">Shop Now →</button>
+      <button class="secondary-btn">Learn More</button>
+    </div>
+
+    <div class="stats">
+      <div>
+        <h3>500+</h3>
+        <p>Products</p>
+      </div>
+
+      <div>
+        <h3>50k+</h3>
+        <p>Customers</p>
+      </div>
+
+      <div>
+        <h3>4.9★</h3>
+        <p>Rating</p>
+      </div>
+    </div>
+
+  </div>
+
+  <<div class="hero-right">
+
+  <div class="blob"></div>
+
+  <!-- TOP CARD -->
+
+  <div class="floating-card top">
+
+    <div class="floating-image">
+      <img src="images/headphones.png" alt="">
+    </div>
+
+    <div class="floating-content">
+      <h4>Auralux Wireless Headphones</h4>
+      <p>$179.00</p>
+    </div>
+
+    <button>Add to Cart</button>
+
+  </div>
+
+  <!-- BOTTOM CARD -->
+
+  <div class="floating-card bottom">
+
+    <div class="floating-image">
+      <img src="images/watch.png" alt="">
+    </div>
+
+    <div class="floating-content">
+      <h4>ChronoX Smart Watch</h4>
+      <p>$279.00</p>
+    </div>
+
+    <button>Add to Cart</button>
+
+  </div>
+
+</div>
+
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="categories">
+
+  <div class="category active">🛍️ All</div>
+  <div class="category">💻 Electronics</div>
+  <div class="category">⌚ Wearables</div>
+  <div class="category">🏠 Home</div>
+  <div class="category">⚽ Sports</div>
+  <div class="category">📚 Books</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section">
+
+  <div class="section-title">
+    <p>OUR STORE</p>
+    <h2>Featured Products</h2>
+  </div>
+
+  <div class="top-row">
+
+    <p>Showing 8 of 20 products</p>
+
+    <select id="sortSelect">
+      <option>Featured</option>
+      <option>Price: Low to High</option>
+      <option>Price: High to Low</option>
+    </select>
+
+  </div>
+
+  <div class="products-grid" id="productsGrid"></div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features">
+
+  <div class="section-title">
+    <p>WHY SHOPVERSE</p>
+    <h2>Built for You</h2>
+  </div>
+
+  <div class="feature-grid">
+
+    <div class="feature-card">
+      <h3>🚚</h3>
+      <h4>Free Shipping</h4>
+      <p>Free delivery on all orders above $50.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>🔒</h3>
+      <h4>Secure Payments</h4>
+      <p>SSL protected secure checkout system.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>↩️</h3>
+      <h4>Easy Returns</h4>
+      <p>7-day hassle free return policy.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>💬</h3>
+      <h4>24/7 Support</h4>
+      <p>Customer support whenever you need.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews">
+
+  <div class="section-title">
+    <p>REVIEWS</p>
+    <h2>What Customers Say</h2>
+  </div>
+
+  <div class="review-grid">
+
+    <div class="review-card">
+      <h3>★★★★★</h3>
+      <p>“Absolutely love the products!”</p>
+      <h4>Sneha R.</h4>
+    </div>
+
+    <div class="review-card">
+      <h3>★★★★★</h3>
+      <p>“Fast delivery and amazing UI.”</p>
+      <h4>Arjun K.</h4>
+    </div>
+
+    <div class="review-card">
+      <h3>★★★★☆</h3>
+      <p>“Beautiful experience shopping here.”</p>
+      <h4>Priya M.</h4>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+
+  <p>STAY UPDATED</p>
+
+  <h2>Get Exclusive Deals</h2>
+
+  <p class="newsletter-text">
+    Subscribe to our newsletter and get 10% off your first order.
+  </p>
+
+  <div class="newsletter-box">
+    <input type="email" placeholder="Enter your email address">
+    <button>Subscribe →</button>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-grid">
+
+    <div>
+      <h3>Verse</h3>
+      <p>Your one-stop destination for premium products.</p>
+    </div>
+
+    <div>
+      <h4>SHOP</h4>
+      <p>All Products</p>
+      <p>Categories</p>
+      <p>Features</p>
+    </div>
+
+    <div>
+      <h4>SUPPORT</h4>
+      <p>FAQ</p>
+      <p>Returns</p>
+      <p>Contact Us</p>
+    </div>
+
+    <div>
+      <h4>FOLLOW US</h4>
+      <p>Instagram</p>
+      <p>Twitter</p>
+      <p>LinkedIn</p>
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- CART -->
+
+<div class="overlay" id="overlay"></div>
+
+<div class="cart-sidebar" id="cartSidebar">
+
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart">✕</button>
+  </div>
+
+  <div id="cartItems"></div>
+
+  <div class="cart-footer">
+    <h4>Total: $<span id="cartTotal">0</span></h4>
+    <button class="checkout-btn">Checkout →</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
